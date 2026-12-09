@@ -1,6 +1,6 @@
 # ☕ Ombra Coffee Roasters
 
-A clean, responsive café website with an interactive beverage menu. Built with plain HTML, CSS and JavaScript — no frameworks or build step.
+A clean, responsive café website with an interactive beverage menu. Built with plain HTML, CSS and JavaScript - no frameworks or build step.
 
 ## Features
 
@@ -24,4 +24,4 @@ js/  data.js · art.js · menu.js · ui.js · main.js
 
 Edit the menu in `js/data.js`.
 
-*Ombra is a demo brand — all content is sample data.*
+*Ombra is a demo brand - all content is sample data.*
