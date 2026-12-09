@@ -1,4 +1,4 @@
-# ☕ Ombra Coffee Roasters
+# Ombra Coffee Roasters
 
 A clean, responsive café website with an interactive beverage menu. Built with plain HTML, CSS and JavaScript - no frameworks or build step.
 
