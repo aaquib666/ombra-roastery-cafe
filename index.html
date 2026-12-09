@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ombra Coffee Roasters — Café &amp; Beverage Menu</title>
+  <meta name="description" content="Ombra is a specialty coffee roastery and café. Explore our full beverage menu: hot and iced coffee, tea, hot chocolate, shakes, fresh juices and signature drinks.">
+  <meta name="theme-color" content="#1d1511">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d1511'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23c9955a' stroke-width='2.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#menu">Skip to the menu</a>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__word"><span>O</span><span>m</span><span>b</span><span>r</span><span>a</span></span>
+      <span class="loader__sub">Coffee Roasters</span>
+      <span class="loader__bar"><i></i></span>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#top" aria-label="Ombra Coffee Roasters — home">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 6c-5 4-5 16 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>Ombra</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#story" data-link>Our Story</a>
+        <a href="#signatures" data-link>Signatures</a>
+        <a href="#menu" data-link>Menu</a>
+        <a href="#visit" data-link>Visit</a>
+      </nav>
+      <a class="btn btn--small btn--ghost header-cta" href="#menu">View menu</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile navigation -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#story">Our Story</a>
+      <a href="#signatures">Signatures</a>
+      <a href="#menu">The Menu</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <p class="mobile-nav__foot">14 Linden Row · Open daily 7 – 6</p>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">Roastery &amp; Café · Est. 2016</p>
+          <h1 id="heroTitle" class="hero__title">
+            <span class="line"><span>Slow mornings,</span></span>
+            <span class="line"><span><em>beautifully</em> poured.</span></span>
+          </h1>
+          <p class="hero__lead reveal" style="--d:.5s">Small-batch coffee, loose-leaf tea and cold-pressed everything — crafted one cup at a time by people who genuinely love what they do.</p>
+          <div class="hero__actions reveal" style="--d:.65s">
+            <a class="btn btn--primary" href="#menu">Explore the menu</a>
+            <a class="btn btn--text" href="#visit">Visit the café <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="hero__facts reveal" style="--d:.8s">
+            <li><strong>45+</strong><span>handcrafted drinks</span></li>
+            <li><strong>Weekly</strong><span>small-batch roasting</span></li>
+            <li><strong>Oat · Soy · Almond</strong><span>always available</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="arch" data-depth="10"></div>
+          <div class="hero__cup" id="heroArt" data-depth="26"></div>
+          <svg class="badge-ring" viewBox="0 0 120 120" data-depth="-14">
+            <defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+            <text><textPath href="#ring" startOffset="0">Freshly roasted · Single origin ·</textPath></text>
+            <circle cx="60" cy="60" r="4" fill="currentColor"/>
+          </svg>
+          <div class="chip chip--a" data-depth="34"><i></i>Ethiopia Guji · washed</div>
+          <div class="chip chip--b" data-depth="-22">Notes of <b>jasmine</b> &amp; <b>stone fruit</b></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#story" aria-label="Scroll to our story"><span></span></a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee"></div>
+    </div>
+
+    <!-- Story -->
+    <section class="section story" id="story" aria-labelledby="storyTitle">
+      <div class="wrap story__grid">
+        <div class="story__head">
+          <p class="eyebrow reveal">Our story</p>
+          <h2 id="storyTitle" class="display reveal">Coffee is a craft.<br>We treat it like one.</h2>
+        </div>
+        <div class="story__body">
+          <p class="lede reveal">Ombra began in 2016 as a single espresso machine in a converted print shop. Today we still roast every bean ourselves, still pull every shot by hand, and still believe a great drink should feel like a small ceremony.</p>
+          <p class="reveal">From the farm gate to your cup, each step is guided by relationships, not transactions — we buy directly from twelve growers across Ethiopia, Colombia and Guatemala, and roast in small batches so every cup tastes like the day it was made.</p>
+        </div>
+        <ol class="pillars">
+          <li class="pillar reveal"><span class="pillar__n">01</span><h3>Sourced with care</h3><p>Direct-trade partnerships with farmers who are paid well above fair-trade minimums.</p></li>
+          <li class="pillar reveal" style="--d:.12s"><span class="pillar__n">02</span><h3>Roasted weekly</h3><p>Light-to-medium profiles in 12 kg batches, rested and delivered to the bar within days.</p></li>
+          <li class="pillar reveal" style="--d:.24s"><span class="pillar__n">03</span><h3>Poured with intent</h3><p>Every barista trains for 200+ hours before they serve a single guest. It shows in the cup.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Signatures -->
+    <section class="section signatures" id="signatures" aria-labelledby="sigTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--light reveal">The signatures</p>
+            <h2 id="sigTitle" class="display display--light reveal">Drinks you won’t<br>find anywhere else.</h2>
+          </div>
+          <p class="section-head__note reveal">Developed over months, refined over seasons. Our three most-loved creations.</p>
+        </div>
+        <div class="sig-grid" id="sigGrid"></div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu" id="menu" aria-labelledby="menuTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">The beverage menu</p>
+            <h2 id="menuTitle" class="display reveal">Something for every<br>mood &amp; moment.</h2>
+          </div>
+          <p class="section-head__note reveal">Choose a category, or filter by what matters to you. Tap any drink for sizes and details. All plant milks are available at no extra charge.</p>
+        </div>
+      </div>
+
+      <div class="menu-bar" id="menuBar">
+        <div class="wrap">
+          <div class="tabs" id="tabs" role="tablist" aria-label="Menu categories"></div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="filters">
+          <div class="filters__chips" id="chips" role="group" aria-label="Dietary filters"></div>
+          <label class="search">
+            <span class="sr-only">Search drinks</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input type="search" id="search" placeholder="Search drinks…" autocomplete="off">
+          </label>
+        </div>
+        <div class="legend" aria-label="Legend">
+          <span><b>VG</b> Vegan</span><span><b>DF</b> Dairy-free</span><span><b>CF</b> Caffeine-free</span><span><b>NS</b> No added sugar</span>
+          <span class="legend__count" id="menuCount" role="status" aria-live="polite"></span>
+        </div>
+        <div id="menuGrid" class="menu-grid"></div>
+        <div class="empty" id="menuEmpty" hidden>
+          <p class="empty__title">No drinks match just yet.</p>
+          <p>Try removing a filter or searching for something else.</p>
+          <button class="btn btn--ghost btn--small" id="resetFilters" type="button">Clear all filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit -->
+    <section class="section visit" id="visit" aria-labelledby="visitTitle">
+      <div class="wrap visit__grid">
+        <div>
+          <p class="eyebrow eyebrow--light reveal">Visit us</p>
+          <h2 id="visitTitle" class="display display--light reveal">Pull up a chair.<br>Stay a while.</h2>
+          <p class="visit__lead reveal">Our doors are open every day. Bring a book, a friend or your laptop — there’s always a seat by the window.</p>
+          <a class="btn btn--light reveal" href="tel:+15550142290">Call +1 (555) 014-2290</a>
+        </div>
+        <div class="visit__cards">
+          <article class="vcard reveal">
+            <h3>Opening hours</h3>
+            <dl class="hours">
+              <div><dt>Monday – Friday</dt><dd>7:00 – 18:00</dd></div>
+              <div><dt>Saturday</dt><dd>8:00 – 19:00</dd></div>
+              <div><dt>Sunday</dt><dd>8:00 – 17:00</dd></div>
+            </dl>
+          </article>
+          <article class="vcard reveal" style="--d:.12s">
+            <h3>Find us</h3>
+            <address>14 Linden Row<br>Old Town Quarter<br><a href="mailto:hello@ombra.coffee">hello@ombra.coffee</a></address>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <a class="brand brand--light" href="#top"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 6c-5 4-5 16 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Ombra</span></a>
+      <p>© <span id="year">2026</span> Ombra Coffee Roasters. Crafted with care.</p>
+      <a class="to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Drink detail dialog -->
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <div class="modal__panel" id="modalPanel"></div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
